@@ -1,0 +1,96 @@
+header {
+    background-color: #556B2F; /* Verde Musgo */
+    color: #DAA520;            /* Dourado */
+    padding: 1rem;
+    text-align: center;
+    top: 0;
+}
+
+footer {
+    background-color: #556B2F; /* Verde Musgo */
+    color: #DAA520;            /* Dourado */
+    text-align: center;
+    padding: 1rem;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.btn {
+    width: 100px;
+    height: 40px;
+    margin: 0.5rem;
+    background-color: #50C878; /* Verde Esmeralda */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #3e9e5d; /* Tom mais escuro do verde esmeralda */
+}
+
+body {
+    background-color: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main-container {
+    max-width: 600px;
+    min-width: 500px;
+    margin: auto;
+    padding: 1rem;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.main-container img {
+    display: block;
+    margin: 0 auto 1rem;
+    max-width: 150px;
+    border-radius: 10px;
+}
+
+a.btn-link {
+    color: #556B2F;  /* Verde Musgo */
+    text-decoration: none;
+    min-width: 300px;
+    height: 10px;
+    font-weight: bold;
+}
+
+#password,
+#email,
+#name {
+    min-width: 400px;
+    height: 40px;
+    padding: 0.5rem;
+    border: 1px solid #556B2F; /* Verde Musgo */
+    border-radius: 5px;
+    background: #f0f5f2;
+    color: #333;
+    cursor: pointer;
+}
+
+#password:hover,
+#email:hover,
+#name:hover {
+    background: #e1f3e4;
+}
+
+#password:focus,
+#email:focus,
+#name:focus {
+    border: 2px solid #DAA520; /* Dourado */
+    outline: none;
+}
